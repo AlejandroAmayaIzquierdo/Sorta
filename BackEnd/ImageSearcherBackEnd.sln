@@ -1,0 +1,24 @@
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.5.2.0
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "ImageSearcherBackEnd", "ImageSearcherBackEnd.csproj", "{48BB48C2-233F-1DE5-5F29-BB0D069C22EF}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{48BB48C2-233F-1DE5-5F29-BB0D069C22EF}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{48BB48C2-233F-1DE5-5F29-BB0D069C22EF}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{48BB48C2-233F-1DE5-5F29-BB0D069C22EF}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{48BB48C2-233F-1DE5-5F29-BB0D069C22EF}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {342C8FED-BB10-4B58-B7E2-B6E6DFBC679F}
+	EndGlobalSection
+EndGlobal
